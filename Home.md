@@ -11,5 +11,10 @@ The [‘init’](https://developer.wordpress.org/reference/hooks/init/) hook may
 
 `add_theme_support( 'control-projects' );`
 
-### Overwrite template
+### Files and folders
+Take note of the files/folders marked required because they are necessary for **Control Projects** plugin to work:
+> control-projects
+> > admin
+> > > settings
+> > > blocks
 
