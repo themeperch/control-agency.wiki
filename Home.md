@@ -13,6 +13,7 @@ The [‘init’](https://developer.wordpress.org/reference/hooks/init/) hook may
 
 ### Files and folders
 Take note of the files/folders marked required because they are necessary for **Control Projects** plugin to work:
+`wp-content/themes/THEMENAME/control-projects/`
 
     admin/
         settings/
