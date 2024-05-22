@@ -13,8 +13,28 @@ The [‘init’](https://developer.wordpress.org/reference/hooks/init/) hook may
 
 ### Files and folders
 Take note of the files/folders marked required because they are necessary for **Control Projects** plugin to work:
-> control-projects
-> > admin 
-> > > settings 
-> > > blocks 
+
+    admin/
+        settings/
+        blocks/
+    blocks/
+    components/
+    global/
+    loop/
+    single/
+    projects/
+        loop/
+        single/
+        template-files.php
+    config.php
+
+
+
+
+
+
+
+
+
+
 
