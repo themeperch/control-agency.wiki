@@ -1,23 +1,23 @@
-**Description**
+### Description
 
 The control_projects_get_title function retrieves the title for the current post or archive page. It includes custom handling for archive pages, allowing for different titles to be set based on the post type
 
-**Parameters**
+### Parameters
 
 This function does not accept any parameters.
 
-**Return**
+### Return
 
     string: The title of the current post or archive page.
 
-**Usage**
+### Usage
 
 ```php
 $title = control_projects_get_title();
 echo $title;
 ```
 
-**Function Code**
+### Function Code
 
 ```php
 if (!function_exists('control_projects_get_title')) {
@@ -43,7 +43,8 @@ if (!function_exists('control_projects_get_title')) {
     }
 }
 ```
-**Notes**
+
+### Notes
 
 * This function first attempts to retrieve the title of the current post using get_the_title().
 * If the current page is an archive page (determined by is_post_type_archive()), it retrieves the archive title using get_the_archive_title().
