@@ -1,4 +1,6 @@
-Thank you for using the Control Projects plugin! We hope this documentation has been helpful. Below are some additional resources and ways to get support:
+Thank you for using the Control Projects plugin! 
+
+We hope this documentation has been helpful. Below are some additional resources and ways to get support:
 
 **Additional Resources**
 
