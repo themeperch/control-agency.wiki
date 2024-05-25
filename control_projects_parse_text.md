@@ -4,19 +4,19 @@ The **control_projects_parse_text** function processes a given text string to re
 
 ### Parameters
 
-$text (string): The input text containing placeholders in the format {placeholder}.
-$args (array|string): An associative array or string of arguments to customize the output. Default is an empty array.
+    $text (string): The input text containing placeholders in the format {placeholder}.
+    $args (array|string): An associative array or string of arguments to customize the output. Default is an empty array.
 
 **Supported arguments**
 
-tag (string): The HTML tag to wrap around the placeholder content. Default is 'span'.
-tagclass (string): The CSS class to add to the HTML tag. Default is an empty string.
-before (string): Text to insert before the HTML tag. Default is an empty string.
-after (string): Text to insert after the HTML tag. Default is an empty string.   
+    tag (string): The HTML tag to wrap around the placeholder content. Default is 'span'.
+    tagclass (string): The CSS class to add to the HTML tag. Default is an empty string.
+    before (string): Text to insert before the HTML tag. Default is an empty string.
+    after (string): Text to insert after the HTML tag. Default is an empty string.   
 
 ### Returns:
 
-(string): The processed text with placeholders replaced by the specified HTML tags.
+    (string): The processed text with placeholders replaced by the specified HTML tags.
 
 ### Usage
 
