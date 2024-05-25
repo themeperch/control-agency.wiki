@@ -1,4 +1,3 @@
-### control_projects_parse_text
 The **control_projects_parse_text** function processes a given text string to replace placeholders enclosed in curly braces {} with HTML tags, optionally wrapped in a hyperlink. It supports various customization options such as specifying the HTML tag, adding CSS classes, and surrounding the content with additional text.
 
 **Parameters:**
