@@ -29,7 +29,7 @@ Take note of the files/folders marked required because they are necessary for **
         template-files.php
     config.php
 
-[Function references](https://github.com/themeperch/control-projects/wiki/Function-references)
+## [Function references](https://github.com/themeperch/control-projects/wiki/Function-references)
 
 
 
