@@ -7,7 +7,7 @@ The **control_projects_parse_text** function processes a given text string to re
 $text (string): The input text containing placeholders in the format {placeholder}.
 $args (array|string): An associative array or string of arguments to customize the output. Default is an empty array.
 
-**Supported arguments:**
+**Supported arguments**
 
 tag (string): The HTML tag to wrap around the placeholder content. Default is 'span'.
 tagclass (string): The CSS class to add to the HTML tag. Default is an empty string.
@@ -18,7 +18,7 @@ after (string): Text to insert after the HTML tag. Default is an empty string.
 
 (string): The processed text with placeholders replaced by the specified HTML tags.
 
-### Example Usage:
+### Usage
 
 ```php
 $text = "Check out our {project} for more details.";
