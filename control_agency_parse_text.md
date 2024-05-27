@@ -1,6 +1,6 @@
 ### Description 
 
-The **control_projects_parse_text** function processes a given text string to replace placeholders enclosed in curly braces {} with HTML tags, optionally wrapped in a hyperlink. It supports various customization options such as specifying the HTML tag, adding CSS classes, and surrounding the content with additional text.
+The **control_agency_parse_text** function processes a given text string to replace placeholders enclosed in curly braces {} with HTML tags, optionally wrapped in a hyperlink. It supports various customization options such as specifying the HTML tag, adding CSS classes, and surrounding the content with additional text.
 
 ### Parameters
 
@@ -29,5 +29,5 @@ $args = array(
    'after' => ']',
    'href' => 'https://example.com/project'
 );
-echo control_projects_parse_text($text, $args);
+echo control_agency_parse_text($text, $args);
 
