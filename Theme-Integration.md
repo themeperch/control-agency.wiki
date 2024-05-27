@@ -7,17 +7,27 @@ The [‘init’](https://developer.wordpress.org/reference/hooks/init/) hook may
 
 ### Files and folders
 Take note of the files/folders marked required because they are necessary for **Control Projects** plugin to work:
-`wp-content/themes/THEMENAME/control-projects/`
+`wp-content/themes/THEMENAME/control-agency/`
 
     admin/
         settings/
         blocks/
     blocks/
     components/
-    global/
-    loop/
-    single/
-    projects/
+    global/  
+    project/
+        loop/
+        single/
+        template-files.php
+    service/
+        loop/
+        single/
+        template-files.php
+    member/
+        loop/
+        single/
+        template-files.php
+    job/
         loop/
         single/
         template-files.php
