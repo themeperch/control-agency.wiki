@@ -6,6 +6,8 @@ Take Control of Your **Projects**, **Services**, **Career** & **Team members** â
 
 ## [Function references](https://github.com/themeperch/control-projects/wiki/Function-references)
 
+## [Hook References](https://github.com/themeperch/control-agency/wiki/Hook-References)
+
 
 
 
