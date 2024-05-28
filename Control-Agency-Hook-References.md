@@ -1,4 +1,4 @@
-## control_agency_block_{$id}_args
+## Blocks Hooks 
 
 The following array structure defines the different components of a Control Agency block. Each key in the array corresponds to a specific section or feature within the block.
 
