@@ -40,3 +40,9 @@ add_filters("control_agency_block_project_gallery_args", function($args){
     return $args;
 });
 ```
+
+### More Hooks for Blocks
+```php
+apply_filters("control_agency_block_{$id}_fields", $fields);  
+apply_filters("control_agency_block_{$id}_fields_std", $defaults);  
+``` 
