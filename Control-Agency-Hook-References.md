@@ -5,7 +5,7 @@ The following array structure defines the different components of a Control Agen
 ### Array Structure
 
 ```php
-$array = array(
+$blocks = array(
     'area-of-expertise' => 'area_of_expertise',
     'banner-single' => 'banner_single',
     'faqs' => 'faqs',
@@ -36,7 +36,7 @@ Below is an example of the default arguments ($args) for the project_gallery sec
 
 ```php
 add_filters("control_agency_block_project_gallery_args", function($args){
-  // Modified $args here...
-return $args;
+    // Modified $args here...
+    return $args;
 });
 ```
