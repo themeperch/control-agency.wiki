@@ -20,6 +20,8 @@ $blocks = array(
     'testimonials' => 'testimonials',
     'what-we-offers' => 'what_we_offers'
 );
+
+$blocks = apply_filters("control_agency_block_sections", $blocks);
 ```  
 
 ### Filter Hook  
