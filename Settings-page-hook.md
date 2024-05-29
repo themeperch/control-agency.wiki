@@ -19,9 +19,9 @@ apply_filters("control_agency_settings_tabs", $tabs);
 
 **Tabs Array Keys Description**
 
-    **general**: Key for the General tab.
-        **label**: The label displayed on the tab, here it is 'General'.
-        **icon**: The icon displayed on the tab, here it is 'dashicons-admin-generic'.
+    general: Key for the General tab.
+        label: The label displayed on the tab, here it is 'General'.
+        icon: The icon displayed on the tab, here it is 'dashicons-admin-generic'.
 
 **Example Usage**
 
